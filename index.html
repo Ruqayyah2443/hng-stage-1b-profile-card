@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Profile Card</title>
+</head>
+<body>
+    <article data-testid="test-profile-card" id="test-profile-card">
+        <figure>
+            <img src="profileImg.jpeg" 
+            alt="Profile picture of John Doe" 
+            data-testid="test-user-avatar"
+            >
+        </figure>
+
+        <div class="content">
+            <header>
+                <h1 data-testid="test-user-name">John Doe</h1>
+            </header>
+            <p data-testid="test-user-bio">Lorem ipsum dolor sit amet, 
+                consectetur adipiscing elit. Donec vel sapien augue.
+            </p>
+
+            <div class="time" data-testid="test-user-time"
+            aria-live="polite" 
+            aria-label="Current time in milliseconds">
+            </div>
+
+            <nav aria-label="Social links">
+                <ul data-testid="test-user-social-links">
+                    <li>
+                        <a href="https://twitter.com" 
+                        data-testid="test-user-social-twitter" target="_blank"
+                        rel="noopener noreferrer"
+                        >
+                            Twitter
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://github.com" 
+                        data-testid="test-user-social-github" target="_blank"
+                        rel="noopener noreferrer"
+                        >
+                            GitHub
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://linkedin.com" 
+                        data-testid="test-user-social-linkedin" target="_blank"
+                        rel="noopener noreferrer"
+                        >
+                            LinkedIn
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+            <section>
+                <h3>Hobbies</h3>
+                <ul data-testid="test-user-hobbies">
+                    <li>Coding</li>
+                    <li>Reading</li>
+                    <li>Gaming</li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>Dislikes</h3>
+                    <ul data-testid="test-user-dislikes">
+                    <li>Slow websites</li>
+                    <li>Unclear documentation</li>
+                    <li>Broken layouts</li>
+                    </ul>
+            </section>
+
+        </div>
+    </article>
+    <script src="main.js"></script>
+</body>
+</html>
